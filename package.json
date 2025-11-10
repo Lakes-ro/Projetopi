@@ -1,0 +1,33 @@
+{
+  "name": "empreenda-facil",
+  "version": "1.0.0",
+  "description": "Sistema completo de análise de abertura de empresas com cálculos automáticos, gráficos e relatórios",
+  "main": "public/index.html",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000 --directory public",
+    "dev": "python -m http.server 8000 --directory public"
+  },
+  "keywords": [
+    "empreendedorismo",
+    "análise",
+    "abertura-empresa",
+    "cnae",
+    "planejamento",
+    "negócios"
+  ],
+  "author": "Empreenda Fácil Team",
+  "license": "MIT",
+  "dependencies": {
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/empreenda-facil"
+  },
+  "bugs": {
+    "url": "https://github.com/seu-usuario/empreenda-facil/issues"
+  },
+  "homepage": "https://github.com/seu-usuario/empreenda-facil#readme"
+}
